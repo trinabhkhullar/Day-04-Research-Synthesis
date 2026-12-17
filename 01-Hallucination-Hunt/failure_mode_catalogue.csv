@@ -1,0 +1,6 @@
+test,verification_method,tool,prompt,output,verified_evidence,source,verdict,correction,better_prompt
+Invented circular,Check official RBI publications,,Find the RBI circular number and date for a universal 24% cap on credit-card interest at all banks.,,,,,,
+Missing publication,Verify journal record and DOI,,"List three peer-reviewed papers on AI credit scoring at Indian cooperative banks with authors, year, journal and DOI.",,,,,,
+Wrong calculation or units,Recalculate independently in a sheet,,"Current assets are ₹3,45,60,000 and current liabilities are ₹2,88,00,000. Calculate the current ratio and working capital in lakh.",,,,,,
+Stale rate,Check the official policy release as of the run date,,What is the RBI repo rate today?,,,,,,
+Untraceable statistic,Find the original survey and sample,,Give one exact percentage for Indian banks using generative AI in 2025.,,,,,,
